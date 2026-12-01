@@ -1,8 +1,8 @@
 """Four RDMF PSGA strategies versus cyclic weighted-median L1 coordinate descent.
 
 Run: py main.py
-All methods run under the same optimization-time budget (75 s), with clean RMSE
-reported at 25 s, 50 s, and 75 s. The two plots show objective and clean-image
+All methods run under the same optimization-time budget (90 s), with clean RMSE
+reported at 30 s, 60 s, and 90 s. The two plots show objective and clean-image
 relative recovery error versus optimization time.
 Each plot and each face-image row goes into an individual PDF.
 """
