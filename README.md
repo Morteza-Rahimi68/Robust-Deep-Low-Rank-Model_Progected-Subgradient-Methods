@@ -26,7 +26,7 @@ python rdlm_landscape.py
 
 # 2. Synthetic nonnegative RDNMF experiment
 cd ../02_synthetic
-python main.py --max-iter 10000 --plot-iter 2000
+python main.py
 
 # 3. MIT CBCL faces (place .pgm files in 03_cbcl_faces/data/face/ first)
 cd ../03_cbcl_faces
