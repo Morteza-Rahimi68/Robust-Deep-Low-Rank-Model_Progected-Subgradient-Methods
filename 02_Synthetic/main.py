@@ -1,6 +1,6 @@
 """Exact-rank RDMF/RDNMF numerical experiment with one timestamped folder per run.
 
-Run: python main.py --max-iter 10000 --plot-iter 2000
+Run: python main.py
 Each run creates results/YYYY-MM-DD_HH-MM-SS/ containing three standalone
 PDF figures (when orbit diagnostics are enabled), scalar histories and metadata.
 """
