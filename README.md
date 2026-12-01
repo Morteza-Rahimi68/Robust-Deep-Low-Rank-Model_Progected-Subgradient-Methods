@@ -11,9 +11,9 @@ pip install -r requirements.txt
 
 ## Repository Structure
 
-- `01_scalar_landscape/` — 2D contour and 3D surface plots of the scalar RDLM objective.
-- `02_synthetic/` — Exact-rank nonnegative RDNMF comparing `Pol`, `Log`, `Log-Lin`, and `Geo` step sizes, including permutation-orbit distance diagnostics.
-- `03_cbcl_faces/` — MIT CBCL 19x19 face recovery with 10% salt-and-pepper corruption comparing PSGA against cyclic weighted-median L1 coordinate descent (independent Python implementation of the Gillis–Vavasis / Daglayan et al. 2024 component updates) under a 75-second optimization-time budget.
+- `01_Scalar_landscape/` — 2D contour and 3D surface plots of the scalar RDLM objective.
+- `02_Synthetic/` — Exact-rank nonnegative RDNMF comparing `Pol`, `Log`, `Log-Lin`, and `Geo` step sizes, including permutation-orbit distance diagnostics.
+- `03_CBCL_faces/` — MIT CBCL 19x19 face recovery with 10% salt-and-pepper corruption comparing PSGA against cyclic weighted-median L1 coordinate descent (independent Python implementation of the Gillis–Vavasis / Daglayan et al. 2024 component updates) under a 75-second optimization-time budget.
 
 ## Running the Experiments
 
@@ -30,7 +30,7 @@ python main.py
 
 # 3. MIT CBCL faces (place .pgm files in 03_cbcl_faces/data/face/ first)
 cd ../03_cbcl_faces
-python compare_gillis.py
+python main.py
 ```
 
 Note: Wall-clock checkpoint results (25 s, 50 s, 75 s) in `03_cbcl_faces` depend slightly on CPU and BLAS configuration.
