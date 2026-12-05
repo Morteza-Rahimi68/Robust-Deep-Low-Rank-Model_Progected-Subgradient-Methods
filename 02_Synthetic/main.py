@@ -19,9 +19,9 @@ from plotting import make_figures
 # Empirically tuned for near-optimum initializations of the supplied experiment.
 # alpha_0 is the numerator scale (not necessarily the actual first step).
 METHODS = {
-    'Pol':     dict(method='pol',     alpha_0=0.4,   k_0=1,   q=0.996),
-    'Log':     dict(method='log',     alpha_0=0.06,  k_0=10,  q=0.996),
-    'Log-Lin': dict(method='log-lin', alpha_0=115,   k_0=100, q=0.996),
+    'Pol':     dict(method='pol',     alpha_0=0.5,   k_0=3,   q=0.99),
+    'Log':     dict(method='log',     alpha_0=0.099,  k_0=8,  q=0.99),
+    'Log-Lin': dict(method='log-lin', alpha_0=18.95,   k_0=2, q=0.99),
     'Geo1':     dict(method='geo',     alpha_0=0.4,   k_0=2,   q=0.97),
     'Geo2':     dict(method='geo',     alpha_0=0.4,   k_0=2,   q=0.99),
 }
